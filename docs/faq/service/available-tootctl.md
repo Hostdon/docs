@@ -66,6 +66,8 @@ hoge.tar.gz
 | nyan.gif | `:nyan:` |
 | smile.png | `:smile:` |
 
+アーカイブの作成方法や登録手順の詳細は、[カスタム絵文字の一括登録](../../manual/mastodon/custom-emoji.md)をご覧ください。
+
 ---
 
 ## 最大投稿文字数の変更
@@ -74,8 +76,12 @@ hoge.tar.gz
 
 - 設定可能な範囲：**1〜50,000文字**
 
+変更手順や再起動時の注意点については、[最大投稿文字数の変更](../../manual/mastodon/max-post-characters.md)をご覧ください。
+
 ## 関連ページ
 
 - [サーバー設定と各種タスク一覧](../../manual/mastodon/server-settings.md)
 - [管理者ユーザーの作成と初回ログイン](../../manual/mastodon/create-admin.md)
 - [ロールについて](../../manual/mastodon/about-role.md)
+- [最大投稿文字数の変更](../../manual/mastodon/max-post-characters.md)
+- [カスタム絵文字の一括登録](../../manual/mastodon/custom-emoji.md)

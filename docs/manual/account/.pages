@@ -3,3 +3,5 @@ arrange:
   - payment-card.md
   - invoices-and-unpaid.md
   - security.md
+  - profile-and-sessions.md
+
