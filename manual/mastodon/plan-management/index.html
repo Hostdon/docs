@@ -1,7 +1,4 @@
-
-<!doctype html>
-<html lang="ja" class="no-js">
-  <head>
+<!DOCTYPE html><html lang="ja" class="no-js"><head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -38,7 +35,7 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=BIZ+UDPGothic:300,300i,400,400i,700,700i%7CInconsolata:400,400i,700,700i&display=fallback">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=BIZ+UDPGothic:300,300i,400,400i,700,700i%7CInconsolata:400,400i,700,700i&amp;display=fallback">
         <style>:root{--md-text-font:"BIZ UDPGothic";--md-code-font:"Inconsolata"}</style>
       
     
@@ -52,7 +49,17 @@
     
     
     
-  </head>
+  <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
   
   
     <body dir="ltr">
@@ -83,12 +90,12 @@
     <a href="../../.." title="Hostdon Documentation" class="md-header__button md-logo" aria-label="Hostdon Documentation" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"></path></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"></path></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -114,7 +121,7 @@
     
       <label class="md-header__button md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"></path></svg>
       </label>
       <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
@@ -123,15 +130,15 @@
       <input type="text" class="md-search__input" name="query" aria-label="検索" placeholder="検索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"></path></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"></path></svg>
       </label>
       <nav class="md-search__options" aria-label="検索">
         
         <button type="reset" class="md-search__icon md-icon" title="クリア" aria-label="クリア" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z"></path></svg>
         </button>
       </nav>
       
@@ -166,7 +173,7 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -178,7 +185,7 @@
     <a href="../../.." title="Hostdon Documentation" class="md-nav__button md-logo" aria-label="Hostdon Documentation" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"></path></svg>
 
     </a>
     Hostdon Documentation
@@ -220,7 +227,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -255,7 +262,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1">
         
           
           <label class="md-nav__link" for="__nav_2_1" id="__nav_2_1_label" tabindex="0">
@@ -403,7 +410,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2">
         
           
           <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
@@ -917,7 +924,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
           <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
@@ -1023,7 +1030,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
         
           
           <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
@@ -1088,7 +1095,7 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1190,38 +1197,38 @@
                   
 
 
-<h1 id="_1">プラン・アドオン・ディスク増量プランの変更<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h1 id="_1">プラン・アドオン・ディスク増量プランの変更<a class="headerlink" href="#_1" title="Permanent link">¶</a></h1>
 <p>運用中のMastodonサーバーについて、ベースプラン・アドオン・ディスク増量プランを変更する手順と申請後の流れを案内します。</p>
-<h2 id="1">1. 「プラン設定」タブを開く<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
+<h2 id="1">1. 「プラン設定」タブを開く<a class="headerlink" href="#1" title="Permanent link">¶</a></h2>
 <ol>
 <li><a href="https://manage.hostdon.jp">Hostdonコントロールパネル</a>にログインします。</li>
 <li>左メニューから <strong>「Mastodonサーバー」→「管理」</strong> を開きます。</li>
 <li>対象サーバーの <strong>「サーバー管理」</strong> をクリックし、<strong>「プラン設定」</strong> タブ（<code>/mastodon/&lt;id&gt;/plan/</code>）を開きます。</li>
 </ol>
-<p><img alt="「プラン設定」タブの画面" src="../../../img/plan-management-01.png" /></p>
+<p><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../../../img/plan-management-01.png" data-desc-position="bottom"><img alt="「プラン設定」タブの画面" src="../../../img/plan-management-01.png"></a></p>
 <p>※ 画面内のプラン名・容量・金額はイメージです。</p>
-<h2 id="2-3">2. 変更できる3つの項目<a class="headerlink" href="#2-3" title="Permanent link">&para;</a></h2>
+<h2 id="2-3">2. 変更できる3つの項目<a class="headerlink" href="#2-3" title="Permanent link">¶</a></h2>
 <p>「プラン設定」タブでは、以下の3種類の変更を申請できます。</p>
-<h3 id="_2">ベースプランの変更<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h3>
-<p>同一リージョン・同一支払頻度の別プランへ変更申請できます。<br />
+<h3 id="_2">ベースプランの変更<a class="headerlink" href="#_2" title="Permanent link">¶</a></h3>
+<p>同一リージョン・同一支払頻度の別プランへ変更申請できます。<br>
 上位プランへの変更（アップグレード）・下位プランへの変更（ダウングレード）のどちらも申請可能です。</p>
 <p>料金の日割り計算やクレジット充当の仕組みについては、<a href="../../../faq/billing/plan-change/">プランを変更した場合、支払いはどのように計算されますか？</a>をご確認ください。</p>
-<h3 id="_3">アドオンの変更<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
-<p>利用可能なアドオン（例：全文検索機能）をチェックボックスで選択し、追加または解除を申請できます。<br />
+<h3 id="_3">アドオンの変更<a class="headerlink" href="#_3" title="Permanent link">¶</a></h3>
+<p>利用可能なアドオン（例：全文検索機能）をチェックボックスで選択し、追加または解除を申請できます。<br>
 チェックをすべて外して申請すると、アドオンの解約となります。</p>
 <p>料金の計算方法については、<a href="../../../faq/billing/addon-change/">アドオンを変更した場合、支払いはどのように計算されますか？</a>をご確認ください。</p>
-<h3 id="_4">ディスク増量プランの変更<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
-<p>追加するディスク増量プランを選択し、数量（<strong>0以上</strong>）を指定して <strong>「確認」</strong> をクリックし、確認画面で内容を確認のうえ申請します。<br />
+<h3 id="_4">ディスク増量プランの変更<a class="headerlink" href="#_4" title="Permanent link">¶</a></h3>
+<p>追加するディスク増量プランを選択し、数量（<strong>0以上</strong>）を指定して <strong>「確認」</strong> をクリックし、確認画面で内容を確認のうえ申請します。<br>
 数量を <strong>0</strong> に指定すると、ディスク増量プランの解約となります。</p>
 <div class="admonition warning">
 <p class="admonition-title">減数・解約時の制限</p>
-<p>変更後のディスク容量上限が <strong>現在のローカルメディア使用量を下回る場合は、減数・解約できません</strong>。<br />
+<p>変更後のディスク容量上限が <strong>現在のローカルメディア使用量を下回る場合は、減数・解約できません</strong>。<br>
 減数や解約を行う場合は、あらかじめ不要なメディアやカスタム絵文字を削除して使用量を下げてから申請してください。使用量の確認方法は<a href="../disk-usage/">ローカルディスク使用状況の確認と容量不足時の対処</a>をご参照ください。</p>
 </div>
 <p>料金の計算方法については、<a href="../../../faq/billing/disk-change/">ディスク増量プランを変更した場合、支払いはどのように計算されますか？</a>をご確認ください。</p>
-<p><img alt="ディスク増量プランの変更画面" src="../../../img/plan-management-02.png" /></p>
+<p><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../../../img/plan-management-02.png" data-desc-position="bottom"><img alt="ディスク増量プランの変更画面" src="../../../img/plan-management-02.png"></a></p>
 <p>※ 画面内のプラン名・容量・金額はイメージです。</p>
-<h2 id="3">3. 申請後の流れと注意点<a class="headerlink" href="#3" title="Permanent link">&para;</a></h2>
+<h2 id="3">3. 申請後の流れと注意点<a class="headerlink" href="#3" title="Permanent link">¶</a></h2>
 <pre class="mermaid"><code>flowchart TD
     A["「プラン設定」タブから変更申請"] --&gt; B["受付メールを受信"]
     B --&gt; C["運営による確認・変更作業"]
@@ -1233,7 +1240,7 @@
 <li><strong>重複申請はできません</strong>：ある種別（ベースプラン / アドオン / ディスク増量プラン）の変更申請が処理中の間は、同じ種別の重複申請はできません。</li>
 <li><strong>解約待ち中は変更できません</strong>：サーバーのステータスが <strong>「解約待ち（<code>PendingCancel</code>）」</strong> の状態にある間は「プラン設定」タブが表示されず、プラン等の変更は行えません。</li>
 </ul>
-<h2 id="_5">関連ページ<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<h2 id="_5">関連ページ<a class="headerlink" href="#_5" title="Permanent link">¶</a></h2>
 <ul>
 <li><a href="../../../faq/billing/plan-change/">プランを変更した場合、支払いはどのように計算されますか？</a></li>
 <li><a href="../../../faq/billing/addon-change/">アドオンを変更した場合、支払いはどのように計算されますか？</a></li>
@@ -1272,7 +1279,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Copyright &copy; 2024 - 2026 Hostdon / Auriga
+      Copyright © 2024 - 2026 Hostdon / Auriga
     </div>
   
   
@@ -1299,5 +1306,7 @@
       <script src="../../../assets/javascripts/bundle.fe8b6f2b.min.js"></script>
       
     
-  </body>
-</html>
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

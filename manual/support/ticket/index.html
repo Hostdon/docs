@@ -1,7 +1,4 @@
-
-<!doctype html>
-<html lang="ja" class="no-js">
-  <head>
+<!DOCTYPE html><html lang="ja" class="no-js"><head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -36,7 +33,7 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=BIZ+UDPGothic:300,300i,400,400i,700,700i%7CInconsolata:400,400i,700,700i&display=fallback">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=BIZ+UDPGothic:300,300i,400,400i,700,700i%7CInconsolata:400,400i,700,700i&amp;display=fallback">
         <style>:root{--md-text-font:"BIZ UDPGothic";--md-code-font:"Inconsolata"}</style>
       
     
@@ -50,7 +47,17 @@
     
     
     
-  </head>
+  <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
   
   
     <body dir="ltr">
@@ -81,12 +88,12 @@
     <a href="../../.." title="Hostdon Documentation" class="md-header__button md-logo" aria-label="Hostdon Documentation" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"></path></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"></path></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -112,7 +119,7 @@
     
       <label class="md-header__button md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"></path></svg>
       </label>
       <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
@@ -121,15 +128,15 @@
       <input type="text" class="md-search__input" name="query" aria-label="検索" placeholder="検索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"></path></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"></path></svg>
       </label>
       <nav class="md-search__options" aria-label="検索">
         
         <button type="reset" class="md-search__icon md-icon" title="クリア" aria-label="クリア" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z"></path></svg>
         </button>
       </nav>
       
@@ -164,7 +171,7 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -176,7 +183,7 @@
     <a href="../../.." title="Hostdon Documentation" class="md-nav__button md-logo" aria-label="Hostdon Documentation" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"></path></svg>
 
     </a>
     Hostdon Documentation
@@ -218,7 +225,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -253,7 +260,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1">
         
           
           <label class="md-nav__link" for="__nav_2_1" id="__nav_2_1_label" tabindex="0">
@@ -401,7 +408,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2">
         
           
           <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
@@ -614,7 +621,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1">
         
           
           <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
@@ -804,7 +811,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
           <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
@@ -1053,7 +1060,7 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1122,9 +1129,9 @@
                   
 
 
-<h1 id="_1">お問い合わせ（サポートチケット）の使い方<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h1 id="_1">お問い合わせ（サポートチケット）の使い方<a class="headerlink" href="#_1" title="Permanent link">¶</a></h1>
 <p>Hostdonコントロールパネルの「お問い合わせ」（サポートチケット）から、運営サポートへ質問や依頼を送信し、やり取りを行う手順を案内します。</p>
-<h2 id="_2">受付体制について<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<h2 id="_2">受付体制について<a class="headerlink" href="#_2" title="Permanent link">¶</a></h2>
 <ul>
 <li><strong>受付時間</strong>：24時間365日受付しています。</li>
 <li><strong>回答目安</strong>：原則として数日以内に回答します（緊急の障害・対応が必要な場合は、コントロールパネルの画面案内に従ってください）。</li>
@@ -1133,7 +1140,7 @@
 <p class="admonition-title">お問い合わせ前の確認をおすすめします</p>
 <p>操作手順や仕様・料金計算に関する疑問は、本ドキュメントの各マニュアルや<a href="../../../">よくある質問</a>をご確認いただくことで、すぐに解決できる場合があります。あわせてご活用ください。</p>
 </div>
-<h2 id="1">1. 新しいお問い合わせを作成する<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
+<h2 id="1">1. 新しいお問い合わせを作成する<a class="headerlink" href="#1" title="Permanent link">¶</a></h2>
 <ol>
 <li><a href="https://manage.hostdon.jp">Hostdonコントロールパネル</a>にログインし、左メニューから <strong>「サポート」→「お問い合わせ」</strong>（<code>/ticket/</code>）を開きます。</li>
 <li>新規作成画面（<code>/ticket/create/</code>）を開き、以下の項目を入力します。<ul>
@@ -1144,16 +1151,16 @@
 </li>
 <li>内容を確認して送信すると、サポートチケットが作成され、登録メールアドレス宛に受付メールが届きます。</li>
 </ol>
-<p><img alt="新規お問い合わせ作成画面" src="../../../img/ticket-01.png" /></p>
-<h2 id="2">2. やり取りの確認とクローズ<a class="headerlink" href="#2" title="Permanent link">&para;</a></h2>
+<p><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../../../img/ticket-01.png" data-desc-position="bottom"><img alt="新規お問い合わせ作成画面" src="../../../img/ticket-01.png"></a></p>
+<h2 id="2">2. やり取りの確認とクローズ<a class="headerlink" href="#2" title="Permanent link">¶</a></h2>
 <ol>
 <li>チケット一覧画面（<code>/ticket/list/</code>）では、<strong>「対応中」</strong> タブと <strong>「解決済み」</strong> タブを切り替えて過去のお問い合わせ履歴を確認できます。</li>
 <li>運営スタッフから返信があると、登録メールアドレス宛に通知メールが届きます。</li>
 <li>対象のチケット詳細画面（<code>/ticket/&lt;pk&gt;/</code>）を開くと、やり取りの履歴を確認できるほか、Markdown記法対応エディタから追加の返信を行えます。</li>
 <li>問題が解決したら、チケット詳細画面の <strong>「解決済みにする」</strong> ボタンをクリックしてチケットをクローズしてください。</li>
 </ol>
-<p><img alt="サポートチケット一覧・詳細画面" src="../../../img/ticket-02.png" /></p>
-<h2 id="_3">関連ページ<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../../../img/ticket-02.png" data-desc-position="bottom"><img alt="サポートチケット一覧・詳細画面" src="../../../img/ticket-02.png"></a></p>
+<h2 id="_3">関連ページ<a class="headerlink" href="#_3" title="Permanent link">¶</a></h2>
 <ul>
 <li><a href="../../account/invoices-and-unpaid/">請求書・領収書の確認と未払い時の対処</a></li>
 <li><a href="../../mastodon/server-settings/">サーバー設定と各種タスク一覧</a></li>
@@ -1191,7 +1198,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Copyright &copy; 2024 - 2026 Hostdon / Auriga
+      Copyright © 2024 - 2026 Hostdon / Auriga
     </div>
   
   
@@ -1218,5 +1225,7 @@
       <script src="../../../assets/javascripts/bundle.fe8b6f2b.min.js"></script>
       
     
-  </body>
-</html>
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

@@ -1,7 +1,4 @@
-
-<!doctype html>
-<html lang="ja" class="no-js">
-  <head>
+<!DOCTYPE html><html lang="ja" class="no-js"><head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -38,7 +35,7 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=BIZ+UDPGothic:300,300i,400,400i,700,700i%7CInconsolata:400,400i,700,700i&display=fallback">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=BIZ+UDPGothic:300,300i,400,400i,700,700i%7CInconsolata:400,400i,700,700i&amp;display=fallback">
         <style>:root{--md-text-font:"BIZ UDPGothic";--md-code-font:"Inconsolata"}</style>
       
     
@@ -52,7 +49,17 @@
     
     
     
-  </head>
+  <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
   
   
     <body dir="ltr">
@@ -83,12 +90,12 @@
     <a href="../../.." title="Hostdon Documentation" class="md-header__button md-logo" aria-label="Hostdon Documentation" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"></path></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"></path></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -114,7 +121,7 @@
     
       <label class="md-header__button md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"></path></svg>
       </label>
       <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
@@ -123,15 +130,15 @@
       <input type="text" class="md-search__input" name="query" aria-label="検索" placeholder="検索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"></path></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"></path></svg>
       </label>
       <nav class="md-search__options" aria-label="検索">
         
         <button type="reset" class="md-search__icon md-icon" title="クリア" aria-label="クリア" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z"></path></svg>
         </button>
       </nav>
       
@@ -166,7 +173,7 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -178,7 +185,7 @@
     <a href="../../.." title="Hostdon Documentation" class="md-nav__button md-logo" aria-label="Hostdon Documentation" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"></path></svg>
 
     </a>
     Hostdon Documentation
@@ -220,7 +227,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
@@ -255,7 +262,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1">
         
           
           <label class="md-nav__link" for="__nav_2_1" id="__nav_2_1_label" tabindex="0">
@@ -403,7 +410,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2">
         
           
           <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
@@ -953,7 +960,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
         
           
           <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
@@ -1059,7 +1066,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3">
         
           
           <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
@@ -1124,7 +1131,7 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1262,9 +1269,9 @@
                   
 
 
-<h1 id="mastodon">[初心者向け] Mastodonスタートアップガイド<a class="headerlink" href="#mastodon" title="Permanent link">&para;</a></h1>
+<h1 id="mastodon">[初心者向け] Mastodonスタートアップガイド<a class="headerlink" href="#mastodon" title="Permanent link">¶</a></h1>
 <p>Hostdonでアカウントを作成してから、Mastodonサーバーを申し込み、初期管理者ユーザーで初回ログインするまでの手順を案内します。</p>
-<h2 id="_1">全体の流れ<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<h2 id="_1">全体の流れ<a class="headerlink" href="#_1" title="Permanent link">¶</a></h2>
 <pre class="mermaid"><code>flowchart TD
     A["1. アカウント作成・メール認証"] --&gt; B["2. コントロールパネルへログイン"]
     B --&gt; C["3. カード登録・デフォルト設定"]
@@ -1276,7 +1283,7 @@
     F2 --&gt; G
     G --&gt; H["6. 初期管理者作成・パスワード再設定"]
     H --&gt; I["初回ログイン完了"]</code></pre>
-<h2 id="1">1. アカウント作成とメール認証<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
+<h2 id="1">1. アカウント作成とメール認証<a class="headerlink" href="#1" title="Permanent link">¶</a></h2>
 <ol>
 <li><a href="https://manage.hostdon.jp/account/sign_up/">新規アカウント登録ページ</a>にアクセスします。</li>
 <li>メールアドレスとパスワードを入力し、Cloudflare Turnstile の認証を完了して登録を実行します。<ul>
@@ -1290,23 +1297,23 @@
 <p class="admonition-title">確認メールが届かない場合</p>
 <p>迷惑メールフォルダに振り分けられていないかご確認ください。見つからない場合は、確認メールの再送画面から再送できます。</p>
 </div>
-<h2 id="2">2. コントロールパネルへログイン<a class="headerlink" href="#2" title="Permanent link">&para;</a></h2>
+<h2 id="2">2. コントロールパネルへログイン<a class="headerlink" href="#2" title="Permanent link">¶</a></h2>
 <p>アカウントの有効化が完了したら、<a href="https://manage.hostdon.jp/account/sign_in/">ログインページ</a>から登録したメールアドレスとパスワードでコントロールパネルにログインします。</p>
-<h2 id="3">3. お支払い方法（クレジットカード）の登録とデフォルト設定<a class="headerlink" href="#3" title="Permanent link">&para;</a></h2>
+<h2 id="3">3. お支払い方法（クレジットカード）の登録とデフォルト設定<a class="headerlink" href="#3" title="Permanent link">¶</a></h2>
 <p>サーバーを申し込む前に、お支払い方法を登録します。利用可能なカードブランドなどについては、<a href="../../../faq/billing/how-to-pay/">支払い方法は何が利用できますか？</a>もあわせてご確認ください。</p>
 <ol>
 <li>コントロールパネルの左メニューから「お支払い情報」を開きます。</li>
 <li>「カードを追加」をクリックし、クレジットカード情報を入力して登録します（3Dセキュアに対応しています）。</li>
 <li>カードの登録後、追加したカードの「設定」から「デフォルトに設定」を選択します。</li>
 </ol>
-<p><img alt="お支払い情報画面の「設定」から「デフォルトに設定」をクリックする手順" src="../../../img/startup-guide-01.png" /></p>
+<p><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../../../img/startup-guide-01.png" data-desc-position="bottom"><img alt="お支払い情報画面の「設定」から「デフォルトに設定」をクリックする手順" src="../../../img/startup-guide-01.png"></a></p>
 <div class="admonition warning">
 <p class="admonition-title">カードのデフォルト設定を必ず確認してください</p>
-<p>初回にカードを追加した直後は、自動でデフォルト設定にならない場合があります。<br />
-追加したカードの「設定」→「デフォルトに設定」を行い、カード一覧で <strong>「デフォルト」</strong> と表示されていることを確認してください。<br />
+<p>初回にカードを追加した直後は、自動でデフォルト設定にならない場合があります。<br>
+追加したカードの「設定」→「デフォルトに設定」を行い、カード一覧で <strong>「デフォルト」</strong> と表示されていることを確認してください。<br>
 デフォルト設定が行われていない状態では、サーバーの申し込み画面でお支払い方法が未登録扱いとなり、手続きを進められません。</p>
 </div>
-<h2 id="4-mastodon">4. Mastodonサーバーの新規申し込み<a class="headerlink" href="#4-mastodon" title="Permanent link">&para;</a></h2>
+<h2 id="4-mastodon">4. Mastodonサーバーの新規申し込み<a class="headerlink" href="#4-mastodon" title="Permanent link">¶</a></h2>
 <ol>
 <li>左メニューから「Mastodonサーバー」→「新規作成」を開きます。</li>
 <li><strong>リージョン</strong>（日本リージョン / シンガポールリージョン）を選択します。</li>
@@ -1329,26 +1336,26 @@
 <li>クーポンコードをお持ちの場合は適用し、確認画面で申し込み内容を確認のうえ <strong>「お申し込み」</strong> をクリックします（カード会社によっては3Dセキュア認証が表示されます）。</li>
 <li>申し込み完了画面が表示され、件名 <code>[Hostdon] 新規サーバー申し込み完了のお知らせ</code> の確認メールが届きます。</li>
 </ol>
-<p><img alt="Mastodonサーバー新規作成画面" src="../../../img/startup-guide-02.png" /></p>
+<p><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../../../img/startup-guide-02.png" data-desc-position="bottom"><img alt="Mastodonサーバー新規作成画面" src="../../../img/startup-guide-02.png"></a></p>
 <p>※ 画面内のプラン名・容量・料金はイメージです。最新のプランおよび料金は申込画面の表示をご確認ください。</p>
 <div class="admonition warning">
 <p class="admonition-title">ドメインは申し込み後に変更できません</p>
 <p>Mastodonの仕様上、一度申し込んだサーバーのドメインは後から変更できません。入力間違いがないか十分にご確認ください。詳しくは<a href="../../../faq/service/domain-change/">申し込んだサーバーのドメインを変更することはできますか？</a>をご覧ください。</p>
 </div>
-<h2 id="5-dns">5. DNS設定とセットアップ完了待ち<a class="headerlink" href="#5-dns" title="Permanent link">&para;</a></h2>
+<h2 id="5-dns">5. DNS設定とセットアップ完了待ち<a class="headerlink" href="#5-dns" title="Permanent link">¶</a></h2>
 <p>ドメインの種類によって、申し込み後の手順が異なります。</p>
-<h3 id="hostdon">Hostdonのサブドメインを選んだ場合<a class="headerlink" href="#hostdon" title="Permanent link">&para;</a></h3>
+<h3 id="hostdon">Hostdonのサブドメインを選んだ場合<a class="headerlink" href="#hostdon" title="Permanent link">¶</a></h3>
 <p>DNS設定は自動で行われ、そのままサーバーのセットアップが進みます。完了までしばらくお待ちください。</p>
-<h3 id="_2">独自ドメインを選んだ場合<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h3>
+<h3 id="_2">独自ドメインを選んだ場合<a class="headerlink" href="#_2" title="Permanent link">¶</a></h3>
 <p>ご自身のDNSサービスにてレコードを設定する必要があります。詳しい手順と注意点は<a href="../dns-setup/">独自ドメインのDNS設定</a>をご覧ください。</p>
 <ul>
 <li>コントロールパネル画面に表示される <strong>Aレコード（必須）</strong> および <strong>AAAAレコード（任意）</strong> を設定します。</li>
 <li>Cloudflare をご利用の場合は、セットアップが完了するまでプロキシ設定を一時的に <strong>無効（DNS only）</strong> にしてください。</li>
 <li>DNS設定はシステム側で10分ごとに自動確認されるほか、画面の手動確認ボタンからも確認できます。確認後、サーバーのセットアップとSSL証明書の取得が自動で進みます。</li>
 </ul>
-<h3 id="_3">セットアップ完了の確認<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<h3 id="_3">セットアップ完了の確認<a class="headerlink" href="#_3" title="Permanent link">¶</a></h3>
 <p>セットアップが完了すると、件名 <code>[Hostdon] サーバー作成完了通知</code> のメールが届き、コントロールパネル上でサーバーのステータスが <strong>「稼働中」</strong> になります。</p>
-<h2 id="6-owner">6. 初期管理者（Owner）ユーザーの作成と初回ログイン<a class="headerlink" href="#6-owner" title="Permanent link">&para;</a></h2>
+<h2 id="6-owner">6. 初期管理者（Owner）ユーザーの作成と初回ログイン<a class="headerlink" href="#6-owner" title="Permanent link">¶</a></h2>
 <p>サーバーが「稼働中」になったら、初期管理者（Owner）ユーザーを作成します。</p>
 <div class="admonition info">
 <p class="admonition-title">初回管理者はコントロールパネルから作成してください</p>
@@ -1360,7 +1367,7 @@
 <li><code>https://&lt;サーバーのドメイン&gt;</code> にアクセスし、設定したパスワードでログインします。</li>
 </ol>
 <p>詳しい手順と注意点は<a href="../create-admin/">管理者ユーザーの作成と初回ログイン</a>をご覧ください。</p>
-<h2 id="7">7. 次にやるとよい設定<a class="headerlink" href="#7" title="Permanent link">&para;</a></h2>
+<h2 id="7">7. 次にやるとよい設定<a class="headerlink" href="#7" title="Permanent link">¶</a></h2>
 <p>初回ログインができたら、安全で快適な運用のために以下の設定もあわせて実施することをおすすめします。</p>
 <ul>
 <li><strong>コントロールパネルのセキュリティ設定</strong>：2要素認証（TOTP）やパスキーを設定しておくと、アカウントの安全性が高まります。</li>
@@ -1399,7 +1406,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      Copyright &copy; 2024 - 2026 Hostdon / Auriga
+      Copyright © 2024 - 2026 Hostdon / Auriga
     </div>
   
   
@@ -1426,5 +1433,7 @@
       <script src="../../../assets/javascripts/bundle.fe8b6f2b.min.js"></script>
       
     
-  </body>
-</html>
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
