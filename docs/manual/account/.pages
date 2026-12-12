@@ -1,0 +1,5 @@
+title: アカウント・お支払い
+arrange:
+  - payment-card.md
+  - invoices-and-unpaid.md
+  - security.md

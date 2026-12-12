@@ -73,3 +73,9 @@ hoge.tar.gz
 サーバー全体の1投稿あたりの最大文字数を変更できます。
 
 - 設定可能な範囲：**1〜50,000文字**
+
+## 関連ページ
+
+- [サーバー設定と各種タスク一覧](../../manual/mastodon/server-settings.md)
+- [管理者ユーザーの作成と初回ログイン](../../manual/mastodon/create-admin.md)
+- [ロールについて](../../manual/mastodon/about-role.md)

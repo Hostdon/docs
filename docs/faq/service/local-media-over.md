@@ -28,6 +28,8 @@ title: ローカルメディア容量がオーバーした場合、どうなり�
 
 ## 関連ページ
 
+- [ローカルディスク使用状況の確認と容量不足時の対処](../../manual/mastodon/disk-usage.md)
+- [プラン・アドオン・ディスク増量プランの変更](../../manual/mastodon/plan-management.md)
 - [ディスク増量プランを変更した場合、支払いはどのように計算されますか？](../billing/disk-change.md)
 - [ローカルメディア容量はいつ・どのように計算されますか？](local-media-calculation.md)
 - [ローカルメディア容量とリモートメディア容量の違いは何ですか？](local-remote-media.md)

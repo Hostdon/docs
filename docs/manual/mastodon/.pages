@@ -4,3 +4,6 @@ arrange:
   - dns-setup.md
   - create-admin.md
   - about-role.md
+  - server-settings.md
+  - plan-management.md
+  - disk-usage.md
