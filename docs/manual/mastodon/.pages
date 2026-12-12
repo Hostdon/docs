@@ -5,5 +5,8 @@ arrange:
   - create-admin.md
   - about-role.md
   - server-settings.md
+  - max-post-characters.md
+  - custom-emoji.md
   - plan-management.md
   - disk-usage.md
+
