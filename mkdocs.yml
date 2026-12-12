@@ -1,17 +1,19 @@
-site_name: Hostdon Documentetion
+site_name: Hostdon Documentation
 theme:
   name: material
+  language: ja
   palette:
-    primary: light bule
+    primary: light blue
   font:
     text: BIZ UDPGothic
     code: Inconsolata
 markdown_extensions:
   - admonition
+  - pymdownx.superfences
+  - toc:
+      permalink: true
 plugins:
-    - awesome-pages
-
-
-
-
-copyright: "&copy; 2024 Hostdon / Auriga"
+  - search:
+      lang: ja
+  - awesome-pages
+copyright: "Copyright &copy; 2024 - 2026 Hostdon / Auriga"
