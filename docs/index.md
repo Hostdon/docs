@@ -8,12 +8,27 @@ Hostdonのドキュメントページです。
 
 ## ご利用ガイド
 
-サービスのお申し込みや設定方法についてのご案内です。
+サービスのお申し込みや設定・運用方法についてのご案内です。
+
+### Mastodon サーバーの開設・運用
 
 * [[初心者向け] Mastodonスタートアップガイド](manual/mastodon/startup-guide.md)
 * [独自ドメインのDNS設定](manual/mastodon/dns-setup.md)
 * [管理者ユーザーの作成と初回ログイン](manual/mastodon/create-admin.md)
 * [ロールについて](manual/mastodon/about-role.md)
+* [サーバー設定と各種タスク一覧](manual/mastodon/server-settings.md)
+* [プラン・アドオン・ディスク増量プランの変更](manual/mastodon/plan-management.md)
+* [ローカルディスク使用状況の確認と容量不足時の対処](manual/mastodon/disk-usage.md)
+
+### アカウント・お支払い
+
+* [クレジットカードの登録・変更・削除](manual/account/payment-card.md)
+* [請求書・領収書の確認と未払い時の対処](manual/account/invoices-and-unpaid.md)
+* [2要素認証（TOTP）とパスキーの設定](manual/account/security.md)
+
+### サポート
+
+* [お問い合わせ（サポートチケット）の使い方](manual/support/ticket.md)
 
 ## よくある質問
 

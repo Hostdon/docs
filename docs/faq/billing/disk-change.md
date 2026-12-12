@@ -32,5 +32,7 @@ title: ディスク増量プランを変更した場合、支払いはどのよ�
 
 ## 関連ページ
 
+- [プラン・アドオン・ディスク増量プランの変更](../../manual/mastodon/plan-management.md)
+- [ローカルディスク使用状況の確認と容量不足時の対処](../../manual/mastodon/disk-usage.md)
 - [ローカルメディア容量がオーバーした場合、どうなりますか？](../service/local-media-over.md)
 - [ローカルメディア容量はいつ・どのように計算されますか？](../service/local-media-calculation.md)
