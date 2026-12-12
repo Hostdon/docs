@@ -1,0 +1,6 @@
+title: Mastodon
+arrange:
+  - startup-guide.md
+  - dns-setup.md
+  - create-admin.md
+  - about-role.md
