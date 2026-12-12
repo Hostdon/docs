@@ -2,8 +2,6 @@ site_name: Hostdon Documentation
 theme:
   name: material
   language: ja
-  palette:
-    primary: light blue
   font:
     text: BIZ UDPGothic
     code: Inconsolata
