@@ -22,6 +22,21 @@ Hostdonのドキュメントページです。
 * [プラン・アドオン・ディスク増量プランの変更](manual/mastodon/plan-management.md)
 * [ローカルディスク使用状況の確認と容量不足時の対処](manual/mastodon/disk-usage.md)
 
+### Mastodon 管理画面ガイド
+
+* [開設直後の初期設定チェックリスト](manual/mastodon-admin/initial-setup.md)
+* [新規登録・承認制・招待リンクの設定](manual/mastodon-admin/registrations-and-invites.md)
+* [モデレーションの基本](manual/mastodon-admin/moderation.md)
+* [連合・リレー・ドメインブロック管理](manual/mastodon-admin/federation-and-relays.md)
+* [お知らせ・カスタム絵文字・外観とクローラー設定](manual/mastodon-admin/customization.md)
+
+### Mastodon 基本の使い方
+
+* [はじめての Mastodon（仕組みとタイムライン）](manual/mastodon-user/getting-started.md)
+* [投稿の基本と公開範囲・引用・CW](manual/mastodon-user/posting-and-visibility.md)
+* [プロフィール設定と便利機能](manual/mastodon-user/profile-and-features.md)
+* [スマホアプリでのログインとアカウント引っ越し](manual/mastodon-user/apps-and-migration.md)
+
 ### アカウント・お支払い
 
 * [クレジットカードの登録・変更・削除](manual/account/payment-card.md)
