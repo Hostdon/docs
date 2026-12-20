@@ -1,0 +1,1994 @@
+<!DOCTYPE html><html lang="ja" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../profile-and-features/">
+      
+      
+        <link rel="next" href="../../account/payment-card/">
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.0, mkdocs-material-9.5.28">
+    
+    
+      
+        <title>スマホアプリでのログインとアカウント引っ越し - Hostdon Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.6543a935.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=BIZ+UDPGothic:300,300i,400,400i,700,700i%7CInconsolata:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"BIZ UDPGothic";--md-code-font:"Inconsolata"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          コンテンツにスキップ
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="ヘッダー">
+    <a href="../../.." title="Hostdon Documentation" class="md-header__button md-logo" aria-label="Hostdon Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"></path></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Hostdon Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              スマホアプリでのログインとアカウント引っ越し
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var media,input,key,value,palette=__md_get("__palette");if(palette&&palette.color){"(prefers-color-scheme)"===palette.color.media&&(media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']"),palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent"));for([key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"></path></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="検索" placeholder="検索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="検索">
+        
+        <button type="reset" class="md-search__icon md-icon" title="クリア" aria-label="クリア" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            検索を初期化
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="ナビゲーション" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Hostdon Documentation" class="md-nav__button md-logo" aria-label="Hostdon Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54Z"></path></svg>
+
+    </a>
+    Hostdon Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Hostdon ドキュメント
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    よくある質問
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            よくある質問
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1">
+        
+          
+          <label class="md-nav__link" for="__nav_2_1" id="__nav_2_1_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    サービスについて
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            サービスについて
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/service/available-tootctl/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    実施可能な tootctl（Mastodon サーバータスク）を教えて
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/service/domain-change/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    申し込んだサーバーのドメインを変更することはできますか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/service/domain-subdomain/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    独自ドメインと Hostdon サブドメインの違いは何ですか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/service/how-to-migrate/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    現在、他社のサービスでMastodonを運用していますが、Hostdonへの移行は可能ですか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/service/local-media-calculation/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    ローカルメディア容量はいつ・どのように計算されますか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/service/local-media-over/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    ローカルメディア容量がオーバーした場合、どうなりますか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/service/local-remote-media/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    ローカルメディア容量とリモートメディア容量の違いは何ですか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/service/region-difference/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    日本リージョンとシンガポールリージョンの違いは何ですか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/service/ssl-certificate/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SSL（HTTPS）証明書の設定は必要ですか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2">
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    お支払いについて
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            お支払いについて
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/billing/addon-change/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    アドオンを変更した場合、支払いはどのように計算されますか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/billing/coupon/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    クーポンコードはどのように利用できますか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/billing/disk-change/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    ディスク増量プランを変更した場合、支払いはどのように計算されますか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/billing/how-to-pay/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    支払い方法は何が利用できますか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/billing/plan-change/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    プランを変更した場合、支払いはどのように計算されますか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/billing/service-cancel/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    解約した場合、支払いはどのように計算されますか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/billing/unpaid-suspension/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    決済に失敗・未払いになった場合はどうなりますか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3">
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    アカウントについて
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            アカウントについて
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/account/lost-2fa/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    2 要素認証の端末を紛失した場合はどうすればよいですか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../faq/account/cannot-delete-account/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    アカウント削除（退会）ができない原因は何ですか？
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    マニュアル
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            マニュアル
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1">
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Mastodon
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            Mastodon
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mastodon/startup-guide/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    [初心者向け] Mastodonスタートアップガイド
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mastodon/dns-setup/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    独自ドメインのDNS設定
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mastodon/create-admin/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    管理者ユーザーの作成と初回ログイン
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mastodon/about-role/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    ロールについて
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mastodon/server-settings/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    サーバー設定と各種タスク一覧
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mastodon/max-post-characters/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    最大投稿文字数の変更
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mastodon/custom-emoji/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    カスタム絵文字の一括登録
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mastodon/plan-management/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    プラン・アドオン・ディスク増量プランの変更
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mastodon/disk-usage/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    ローカルディスク使用状況の確認と容量不足時の対処
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2">
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Mastodon 管理画面ガイド
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            Mastodon 管理画面ガイド
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mastodon-admin/initial-setup/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    開設直後の初期設定チェックリスト
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mastodon-admin/registrations-and-invites/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    新規登録・承認制・招待リンクの設定
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mastodon-admin/moderation/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    モデレーションの基本
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mastodon-admin/federation-and-relays/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    連合・リレー・ドメインブロック管理
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mastodon-admin/customization/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    お知らせ・カスタム絵文字・外観とクローラー設定
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Mastodon 基本の使い方
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            Mastodon 基本の使い方
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    はじめての Mastodon（仕組みとタイムライン）
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../posting-and-visibility/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    投稿の基本と公開範囲・引用・CW
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../profile-and-features/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    プロフィール設定と便利機能
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    スマホアプリでのログインとアカウント引っ越し
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    スマホアプリでのログインとアカウント引っ越し
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. スマホアプリ・クライアントでのログイン手順
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. スマホアプリ・クライアントでのログイン手順">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      ログインの基本ステップ
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. アカウントの引っ越し手順
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. アカウントの引っ越し手順">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      引っ越し全体の流れ
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      具体的な手順
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="具体的な手順">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      手順 1：引っ越し先サーバーで新アカウントを作成する
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      手順 2：引っ越し元アカウントのデータを CSV でエクスポートする（事前準備）
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      手順 3：引っ越し先（新アカウント）で旧アカウントのエイリアスを作成する
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      手順 4：引っ越し元（旧アカウント）から「フォロワーを引き継ぐ」を実行する
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      手順 5：引っ越し先（新アカウント）へ CSV をインポートする
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. アカウント引っ越し時の注意点
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      関連ページ
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4">
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    アカウント・お支払い
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            アカウント・お支払い
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../account/payment-card/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    クレジットカードの登録・変更・削除
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../account/invoices-and-unpaid/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    請求書・領収書の確認と未払い時の対処
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../account/security/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    2要素認証（TOTP）とパスキーの設定
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../account/profile-and-sessions/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    会員情報の変更・セッション管理・退会
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5">
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    サポート
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            サポート
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../support/ticket/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    お問い合わせ（サポートチケット）の使い方
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. スマホアプリ・クライアントでのログイン手順
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. スマホアプリ・クライアントでのログイン手順">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      ログインの基本ステップ
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. アカウントの引っ越し手順
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. アカウントの引っ越し手順">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      引っ越し全体の流れ
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      具体的な手順
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="具体的な手順">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      手順 1：引っ越し先サーバーで新アカウントを作成する
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      手順 2：引っ越し元アカウントのデータを CSV でエクスポートする（事前準備）
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      手順 3：引っ越し先（新アカウント）で旧アカウントのエイリアスを作成する
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      手順 4：引っ越し元（旧アカウント）から「フォロワーを引き継ぐ」を実行する
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-csv" class="md-nav__link">
+    <span class="md-ellipsis">
+      手順 5：引っ越し先（新アカウント）へ CSV をインポートする
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. アカウント引っ越し時の注意点
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      関連ページ
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+<h1 id="_1">スマホアプリでのログインとアカウント引っ越し<a class="headerlink" href="#_1" title="Permanent link">¶</a></h1>
+<p>スマートフォンの公式 Mastodon アプリやサードパーティ製クライアントから自分のサーバーへログインする手順と、別の Mastodon サーバーへアカウントを引っ越しする手順・注意点を案内します。</p>
+<h2 id="1">1. スマホアプリ・クライアントでのログイン手順<a class="headerlink" href="#1" title="Permanent link">¶</a></h2>
+<p>Mastodon は Web ブラウザだけでなく、iOS / Android 向けの <strong>公式 Mastodon アプリ</strong> や、各種サードパーティ製クライアントアプリからも利用できます。</p>
+<h3 id="_2">ログインの基本ステップ<a class="headerlink" href="#_2" title="Permanent link">¶</a></h3>
+<ol>
+<li>スマートフォンに公式 Mastodon アプリ（またはお好みのクライアントアプリ）をインストールして起動します。</li>
+<li><strong>「ログイン」</strong> をタップします。</li>
+<li><strong>サーバーの検索／入力画面</strong> が表示されたら、自分のアカウントがあるサーバーの <strong>ドメイン名</strong> を入力します（例：<code>demo.hostdon.ne.jp</code> や、ご自身の独自ドメイン <code>social.example.com</code> など）。<ul>
+<li><code>https://</code> を付けず、ドメイン部分のみを入力してください。</li>
+</ul>
+</li>
+<li>候補に表示された自分のサーバーを選択します。</li>
+<li>ブラウザ画面（OAuth 認証画面）が開くので、そのサーバーに登録している <strong>メールアドレスとパスワード</strong>（2 要素認証を設定している場合は認証コードやパスキー）でログインし、アプリからのアクセスを許可します。</li>
+</ol>
+<div class="admonition warning">
+<p class="admonition-title">別のサーバー（<code>mastodon.social</code> 等）と間違えないようにご注意ください</p>
+<p>Mastodon はサーバーごとにアカウントが独立しています。<br>
+アプリ起動直後に初期選択されている別サーバー（例：<code>mastodon.social</code>）のままログインしようとすると、「メールアドレスまたはパスワードが正しくありません」とエラーになります。必ず <strong>自分のアカウントを作成したサーバーのドメイン名</strong> を指定してからログインしてください。</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">複数のアカウントを使い分けたい場合</p>
+<p>ほとんどの Mastodon アプリはマルチアカウントに対応しています。アカウントメニューから「アカウントを追加」を選び、別のサーバーのドメイン名と認証情報を追加することで、アプリ内で簡単に切り替えられます。</p>
+</div>
+<h2 id="2">2. アカウントの引っ越し手順<a class="headerlink" href="#2" title="Permanent link">¶</a></h2>
+<p>別の Mastodon サーバーへ移動したい場合や、独自ドメインを変更した新サーバーへ移りたい場合は、Mastodon 標準の <strong>アカウントの引っ越し</strong> 機能を使うことで、フォロワーを新アカウントへ自動的に引き継げます。</p>
+<h3 id="_3">引っ越し全体の流れ<a class="headerlink" href="#_3" title="Permanent link">¶</a></h3>
+<pre class="mermaid"><code>flowchart TD
+    A["1. 引っ越し先サーバーで&lt;br&gt;新アカウントを作成"] --&gt; B["2. 引っ越し元アカウントから&lt;br&gt;フォロー一覧等を CSV エクスポート"]
+    B --&gt; C["3. 引っ越し先アカウントで&lt;br&gt;旧アカウントをエイリアス作成"]
+    C --&gt; D["4. 引っ越し元アカウントで&lt;br&gt;フォロワーを引き継ぐを実行"]
+    D --&gt; E["フォロワーが新アカウントへ自動移行&lt;br&gt;（旧アカウントはリダイレクト状態に）"]
+    E --&gt; F["5. 引っ越し先アカウントへ&lt;br&gt;フォロー一覧等の CSV をインポート"]</code></pre>
+<p><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../../../img/mastodon-user-migration-01.png" data-desc-position="bottom"><img alt="「アカウントの引っ越し」画面（/settings/migration）" src="../../../img/mastodon-user-migration-01.png"></a></p>
+<h3 id="_4">具体的な手順<a class="headerlink" href="#_4" title="Permanent link">¶</a></h3>
+<h4 id="1_1">手順 1：引っ越し先サーバーで新アカウントを作成する<a class="headerlink" href="#1_1" title="Permanent link">¶</a></h4>
+<p>引っ越し先のサーバーで、あらかじめ新しいアカウントを作成しておきます。プロフィール（表示名・自己紹介・アバター等）も先に整えておくと、引っ越し後にフォロワーから認識されやすくなります。</p>
+<h4 id="2-csv">手順 2：引っ越し元アカウントのデータを CSV でエクスポートする（事前準備）<a class="headerlink" href="#2-csv" title="Permanent link">¶</a></h4>
+<p>アカウントの引っ越し機能で自動的に移行されるのは <strong>フォロワーのみ</strong> です。フォロー中のアカウント一覧などは、引っ越しを実行する前にエクスポートしておきます。</p>
+<ol>
+<li>引っ越し元（旧アカウント）の設定画面から <strong>「インポート・エクスポート」＞「データエクスポート」</strong>（<code>/settings/export</code>）を開きます。</li>
+<li>必要に応じて以下の CSV ファイルをダウンロードします。<ul>
+<li>フォローしているアカウント</li>
+<li>リスト</li>
+<li>ブロック中のアカウント / ミュート中のアカウント</li>
+<li>ブロック中のドメイン</li>
+<li>ブックマーク</li>
+</ul>
+</li>
+<li>過去の投稿やメディアを手元に保管したい場合は、同じ画面から <strong>アーカイブのリクエスト</strong> も行えます。</li>
+</ol>
+<h4 id="3">手順 3：引っ越し先（新アカウント）で旧アカウントのエイリアスを作成する<a class="headerlink" href="#3" title="Permanent link">¶</a></h4>
+<ol>
+<li><strong>引っ越し先（新アカウント）</strong> でログインし、設定画面の <strong>「アカウント」＞「アカウント設定」</strong>（<code>/auth/edit</code>）にある <code>別のアカウントに引っ越す</code> のリンクから <strong><code>アカウントの引っ越し</code></strong>（<code>/settings/migration</code>）を開きます。</li>
+<li>画面下部の <strong>⑤ <code>アカウントエイリアスを作成</code></strong>（<code>/settings/aliases</code>）を開きます。</li>
+<li><strong><code>引っ越し元のユーザー ID</code></strong> に旧アカウントのハンドルを <strong><code>ユーザー名@旧サーバーのドメイン</code></strong> 形式で入力し、<strong><code>エイリアスを作成</code></strong> をクリックします。</li>
+</ol>
+<h4 id="4">手順 4：引っ越し元（旧アカウント）から「フォロワーを引き継ぐ」を実行する<a class="headerlink" href="#4" title="Permanent link">¶</a></h4>
+<ol>
+<li><strong>引っ越し元（旧アカウント）</strong> でログインし、設定画面の <strong>「アカウント」＞「アカウント設定」</strong>（<code>/auth/edit</code>）＞ <code>別のアカウントに引っ越す</code> から <strong><code>アカウントの引っ越し</code></strong>（<code>/settings/migration</code>）を開きます。</li>
+<li>上部の <strong>① 引っ越し前の注意事項</strong>（6 項目）を確認したうえで、以下を入力します。<ul>
+<li><strong>② <code>引っ越し先のユーザーID</code></strong>：<code>ユーザー名@新サーバーのドメイン</code></li>
+<li><strong>③ <code>現在のパスワード</code></strong>：旧アカウントのパスワード</li>
+</ul>
+</li>
+<li><strong>④ <code>フォロワーを引き継ぐ</code></strong> をクリックして実行します。実行すると、旧アカウントのプロフィールには新アカウントへの案内（リダイレクト）が表示され、フォロワーが順次新アカウントへ自動移行されます。</li>
+</ol>
+<h4 id="5-csv">手順 5：引っ越し先（新アカウント）へ CSV をインポートする<a class="headerlink" href="#5-csv" title="Permanent link">¶</a></h4>
+<ol>
+<li>引っ越し先（新アカウント）の設定画面から <strong>「インポート・エクスポート」＞「インポート」</strong>（<code>/settings/import</code>）を開きます。</li>
+<li>手順 2 で書き出した CSV ファイル（フォロー一覧・ミュート・ブロック・ブックマーク・リスト等）を種別ごとに選択し、「結合（マージ）」で取り込みます。</li>
+</ol>
+<h2 id="3_1">3. アカウント引っ越し時の注意点<a class="headerlink" href="#3_1" title="Permanent link">¶</a></h2>
+<div class="admonition warning">
+<p class="admonition-title">過去投稿は引っ越し先へ自動移行されません</p>
+<p>アカウントの引っ越し機能で自動移行されるのは <strong>フォロワーのフォロー関係のみ</strong> です。<br>
+<strong>過去の投稿・お気に入り・フォロー中の一覧・メディアファイル・プロフィール情報は新アカウントへ自動コピーされません。</strong> 過去の投稿を保存しておきたい場合は、必ず引っ越し前にデータエクスポート画面からアーカイブをダウンロードしておいてください。</p>
+</div>
+<ul>
+<li><strong>引っ越しのクールダウン期間</strong>：<code>フォロワーを引き継ぐ</code> を実行すると、一定期間（通常 30 日間）は再度引っ越しを実行できません。<code>引っ越し先のユーザーID</code> に間違いがないか十分確認してから実行してください。</li>
+<li><strong>フォロワーを移行せず案内だけ出したい場合</strong>：フォロワーの自動移行を行わず、旧プロフィールに新アカウントへの案内だけを表示したい場合は、<code>アカウントの引っ越し</code> 画面の <strong><code>フォロワーを残したまま引っ越す</code></strong> リンクを利用できます。</li>
+<li><strong>引っ越し後の旧アカウントの扱い</strong>：引っ越しが完了した旧アカウントはリダイレクト状態となり、通常の投稿はできなくなります（設定画面へのアクセスやデータエクスポート、引っ越しの取り消しは引き続き可能です）。</li>
+<li><strong>サーバーのドメインを変更したい場合</strong>：Hostdon で運用中のサーバーのドメインを変更することは仕様上できないため、新ドメインでサーバーを新規作成して本手順でアカウントを移行します。詳しくは<a href="../../../faq/service/domain-change/">申し込んだサーバーのドメインを変更することはできますか？</a>もご参照ください。</li>
+</ul>
+<h2 id="_5">関連ページ<a class="headerlink" href="#_5" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="../getting-started/">はじめての Mastodon（仕組みとタイムライン）</a></li>
+<li><a href="../profile-and-features/">プロフィール設定と便利機能</a></li>
+<li><a href="../../../faq/service/domain-change/">申し込んだサーバーのドメインを変更することはできますか？</a></li>
+</ul>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2024 - 2026 Hostdon / Auriga
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../../..", "features": [], "search": "../../../assets/javascripts/workers/search.b8dbb3d2.min.js", "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.fe8b6f2b.min.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
