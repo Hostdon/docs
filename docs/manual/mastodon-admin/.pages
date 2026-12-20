@@ -1,0 +1,7 @@
+title: Mastodon 管理画面ガイド
+arrange:
+  - initial-setup.md
+  - registrations-and-invites.md
+  - moderation.md
+  - federation-and-relays.md
+  - customization.md

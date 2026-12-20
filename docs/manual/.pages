@@ -1,5 +1,7 @@
 title: マニュアル
 arrange:
   - mastodon
+  - mastodon-admin
+  - mastodon-user
   - account
   - support

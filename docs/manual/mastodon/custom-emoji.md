@@ -77,7 +77,10 @@ tar -czvf ../emojis.tar.gz *.png *.gif
 - **カテゴリの設定**：絵文字ピッカーで見やすく分類するため、必要に応じてカテゴリを設定できます。
 - **無効化・削除**：不要になった絵文字の非表示化や削除も、Mastodonの管理画面から行えます。
 
+Mastodon 管理画面側でのカスタム絵文字管理や、お知らせ・外観カスタマイズについては[お知らせ・カスタム絵文字・外観とクローラー設定](../mastodon-admin/customization.md)もご参照ください。
+
 ## 関連ページ
 
+- [お知らせ・カスタム絵文字・外観とクローラー設定](../mastodon-admin/customization.md)
 - [サーバー設定と各種タスク一覧](server-settings.md)
 - [実施可能な tootctl（Mastodon サーバータスク）を教えて](../../faq/service/available-tootctl.md)

@@ -91,6 +91,7 @@ Mastodonにはユーザーにロールを付与することができます。
 
 ## 関連ページ
 
+- [モデレーションの基本](../mastodon-admin/moderation.md)
 - [管理者ユーザーの作成と初回ログイン](create-admin.md)
 - [[初心者向け] Mastodonスタートアップガイド](startup-guide.md)
 - [実施可能な tootctl（Mastodon サーバータスク）を教えて](../../faq/service/available-tootctl.md)
